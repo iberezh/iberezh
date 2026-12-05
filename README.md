@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/ilya-berezhniak-0380b8331/"><img src="img/follow-li.svg" width="49%" alt="LinkedIn followers, follow"></a>
   <a href="https://x.com/iberezh_"><img src="img/follow-x.svg" width="49%" alt="X followers, follow"></a>
 </p>
-<p align="center"><a href="https://iberezh.site/blog#sub-email"><b>Get the next test by email →</b></a></p>
+<p align="center"><a href="https://iberezh.site/blog/valkey-vs-redis#sub-email"><b>Get the next test by email →</b></a></p>
 
 <img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
 <img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
