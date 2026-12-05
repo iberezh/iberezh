@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Now at Paralect since July 2026: product engineer and team lead. Paralect builds startups the lean way, 50+ so far. I build a platform for home and commercial service businesses front to back. Every release: plan, split, build, test, demo, changelog.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.hl{opacity:0;animation:hl 6s linear infinite both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@keyframes hl{0%{opacity:0}3%,15%{opacity:1}19%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.hl{opacity:0}}
+</style>
+<rect width="1200" height="440" rx="22" fill="#0e0e11"/>
+<rect x=".5" y=".5" width="1199" height="439" rx="21.5" fill="none" stroke="#26262d"/>
+<text x="48" y="68" class="m up" font-size="15" font-weight="600" fill="#fff500" letter-spacing=".5">NOW AT PARALECT · SINCE JUL 2026</text>
+<text x="46" y="132" class="s up" font-size="50" font-weight="800" letter-spacing="-1.5" fill="#f1f1ec" style="animation-delay:.1s">Product engineer and team lead</text>
+<g class="s up" font-size="20" fill="#9d9da5" style="animation-delay:.2s">
+<text x="48" y="182">Paralect builds startups the lean way, 50+ so far. I build one of its client products front to back:</text>
+<text x="48" y="212">a platform for home and commercial service businesses, with a web app, a mobile app and a customer portal.</text>
+</g>
+<text x="48" y="268" class="m up" font-size="14" fill="#7f7f88" style="animation-delay:.5s">every release, with the team and the client</text>
+<g class="up" style="animation-delay:0.60s"><rect x="48" y="292" width="170" height="78" rx="12" fill="#15151a" stroke="#26262d"/>
+<rect x="48" y="292" width="170" height="78" rx="12" fill="none" stroke="#fff500" stroke-width="2" class="hl" style="animation-delay:1.4s"/>
+<text x="64" y="323" class="m" font-size="12" fill="#7f7f88">01</text>
+<text x="92" y="323" class="m" font-size="16" font-weight="700" fill="#f1f1ec">Plan</text>
+<text x="64" y="352" class="m" font-size="12" fill="#9d9da5">what ships, why</text></g>
+<g class="up" style="animation-delay:0.68s"><rect x="234" y="292" width="170" height="78" rx="12" fill="#15151a" stroke="#26262d"/>
+<rect x="234" y="292" width="170" height="78" rx="12" fill="none" stroke="#fff500" stroke-width="2" class="hl" style="animation-delay:2.4s"/>
+<text x="250" y="323" class="m" font-size="12" fill="#7f7f88">02</text>
+<text x="278" y="323" class="m" font-size="16" font-weight="700" fill="#f1f1ec">Split</text>
+<text x="250" y="352" class="m" font-size="12" fill="#9d9da5">1 owner per task</text></g>
+<g class="up" style="animation-delay:0.76s"><rect x="420" y="292" width="170" height="78" rx="12" fill="#15151a" stroke="#26262d"/>
+<rect x="420" y="292" width="170" height="78" rx="12" fill="none" stroke="#fff500" stroke-width="2" class="hl" style="animation-delay:3.4s"/>
+<text x="436" y="323" class="m" font-size="12" fill="#7f7f88">03</text>
+<text x="464" y="323" class="m" font-size="16" font-weight="700" fill="#f1f1ec">Build</text>
+<text x="436" y="352" class="m" font-size="12" fill="#9d9da5">model to screen</text></g>
+<g class="up" style="animation-delay:0.84s"><rect x="606" y="292" width="170" height="78" rx="12" fill="#15151a" stroke="#26262d"/>
+<rect x="606" y="292" width="170" height="78" rx="12" fill="none" stroke="#fff500" stroke-width="2" class="hl" style="animation-delay:4.4s"/>
+<text x="622" y="323" class="m" font-size="12" fill="#7f7f88">04</text>
+<text x="650" y="323" class="m" font-size="16" font-weight="700" fill="#f1f1ec">Test</text>
+<text x="622" y="352" class="m" font-size="12" fill="#9d9da5">on every change</text></g>
+<g class="up" style="animation-delay:0.92s"><rect x="792" y="292" width="170" height="78" rx="12" fill="#15151a" stroke="#26262d"/>
+<rect x="792" y="292" width="170" height="78" rx="12" fill="none" stroke="#fff500" stroke-width="2" class="hl" style="animation-delay:5.4s"/>
+<text x="808" y="323" class="m" font-size="12" fill="#7f7f88">05</text>
+<text x="836" y="323" class="m" font-size="16" font-weight="700" fill="#f1f1ec">Demo</text>
+<text x="808" y="352" class="m" font-size="12" fill="#9d9da5">feedback on call</text></g>
+<g class="up" style="animation-delay:1.00s"><rect x="978" y="292" width="170" height="78" rx="12" fill="#15151a" stroke="#26262d"/>
+<rect x="978" y="292" width="170" height="78" rx="12" fill="none" stroke="#fff500" stroke-width="2" class="hl" style="animation-delay:6.4s"/>
+<text x="994" y="323" class="m" font-size="12" fill="#7f7f88">06</text>
+<text x="1022" y="323" class="m" font-size="16" font-weight="700" fill="#f1f1ec">Changelog</text>
+<text x="994" y="352" class="m" font-size="12" fill="#9d9da5">every release</text></g>
+<text x="1152" y="410" class="m up" font-size="15" font-weight="600" fill="#fff500" text-anchor="end" style="animation-delay:1s">paralect.com →</text>
+</svg>
