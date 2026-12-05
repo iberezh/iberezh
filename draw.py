@@ -98,8 +98,8 @@ stamp = f'redrawn every night · {today.day} {today.strftime("%b %Y")}'
 yr = [(d, n) for d, n in days if d > today - dt.timedelta(days=365)]
 bd_day, bd_n = max(yr, key=lambda x: x[1])
 tiles = [(fmt(cal['totalContributions']), ['contributions in', 'the last year'], 1),
-         (fmt(full[bk]), [f'in {dt.date(bk[0], bk[1], 1).strftime("%B %Y")},', 'my busiest month'], 0),
-         (fmt(bd_n), [f'on {bd_day.day} {bd_day.strftime("%b %Y")},', 'my busiest day'], 0)]
+         (fmt(full[bk]), ['my most productive month,', dt.date(bk[0], bk[1], 1).strftime("%B %Y")], 0),
+         (fmt(bd_n), ['my record for a single day,', f'{bd_day.day} {bd_day.strftime("%b %Y")}'], 0)]
 ts = []
 for i, (big, small, hot) in enumerate(tiles):
     x = 48 + i * 376
@@ -107,7 +107,7 @@ for i, (big, small, hot) in enumerate(tiles):
     ts.append(f'''<g class="up" style="animation-delay:{.15 + i*.1:.2f}s"><rect x="{x}" y="108" width="352" height="168" rx="16" fill="{bg}" stroke="{'#fff500' if hot else '#26262d'}"/>
 <text x="{x+22}" y="182" class="s" font-size="66" font-weight="800" letter-spacing="-2.4" fill="{fg}">{big}</text>
 <text x="{x+22}" y="220" class="m" font-size="14" fill="{sub}">{small[0]}</text><text x="{x+22}" y="242" class="m" font-size="14" fill="{sub}">{small[1]}</text></g>''')
-w('stats', HEAD.format(w=1200, h=316, a=f"On GitHub: {tiles[0][0]} contributions in the last year, {tiles[1][0]} in my busiest month, {tiles[2][0]} on my busiest day.", css='') + DOTS + card(1200, 316) + f'''
+w('stats', HEAD.format(w=1200, h=316, a=f"On GitHub: {tiles[0][0]} contributions in the last year, {tiles[1][0]} in my most productive month, {tiles[2][0]} as my record for a single day.", css='') + DOTS + card(1200, 316) + f'''
 <text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="#f1f1ec">On GitHub</text>
 <text x="1152" y="70" class="m up" font-size="14" fill="#7f7f88" text-anchor="end">{stamp}</text>
 {''.join(ts)}
@@ -167,4 +167,4 @@ for key, name, n, goal in [('li', 'LinkedIn', latest('li_followers'), 5000), ('x
 <text x="48" y="194" class="m" font-size="14" fill="#7f7f88">{pct:.0%} of {goal:,} by the end of 2027</text>
 <g class="up" style="animation-delay:.5s"><rect x="420" y="40" width="112" height="36" rx="10" fill="#fff500"/><text x="476" y="64" class="m" font-size="15" font-weight="700" fill="#0e0e11" text-anchor="middle">follow →</text></g>
 </svg>''')
-print('drawn', today, '| last year:', cal['totalContributions'], '| busiest month:', full[bk], '| followers:', latest('li_followers'), latest('x_followers'))
+print('drawn', today, '| last year:', cal['totalContributions'], '| top month:', full[bk], '| followers:', latest('li_followers'), latest('x_followers'))
