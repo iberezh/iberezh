@@ -97,14 +97,24 @@ stamp = f'redrawn every night · {today.day} {today.strftime("%b %Y")}'
 # stats
 tiles = [(fmt(cal['totalContributions']), ['contributions in', 'the last year'], 1),
          (fmt(full[bk]), [f'in {dt.date(bk[0], bk[1], 1).strftime("%B %Y")},', 'my busiest month'], 0)]
+# right half of each tile: the bars behind the number (weekly for the year, daily for the busiest month)
+def spark(vals, x0, cap, fg, hi, cc):
+    m, step = max(vals) or 1, 254 / len(vals)
+    top = vals.index(max(vals))
+    bars = ''.join(f'<rect class="gr" style="animation-delay:{.3 + k*.012:.3f}s" x="{x0 + k*step:.1f}" y="{244 - max(3, v / m * 92):.1f}" width="{step*.64:.1f}" height="{max(3, v / m * 92):.1f}" rx="1.5" fill="{hi if k == top else fg}"/>' for k, v in enumerate(vals))
+    return f'<text x="{x0 + 254:.0f}" y="138" class="m" font-size="12" fill="{cc}" text-anchor="end">{cap}</text>' + bars
+wk = [sum(n for _, n in w_) for w_ in weeks[-52:]]
+bd = [n for d, n in days if (d.year, d.month) == bk]
+sparks = [spark(wk, 48 + 262, 'per week', '#3d3b12', '#0e0e11', '#3d3b12'),
+          spark(bd, 48 + 564 + 262, 'per day', '#3a3a42', '#fff500', '#7f7f88')]
 ts = []
 for i, (big, small, hot) in enumerate(tiles):
     x = 48 + i * 564
     fg, sub, bg = ('#0e0e11', '#3d3b12', '#fff500') if hot else ('#f1f1ec', '#9d9da5', '#15151a')
     ts.append(f'''<g class="up" style="animation-delay:{.15 + i*.1:.2f}s"><rect x="{x}" y="108" width="540" height="168" rx="16" fill="{bg}" stroke="{'#fff500' if hot else '#26262d'}"/>
 <text x="{x+24}" y="176" class="s" font-size="52" font-weight="800" letter-spacing="-1.8" fill="{fg}">{big}</text>
-<text x="{x+24}" y="220" class="m" font-size="15" fill="{sub}">{small[0]}</text><text x="{x+24}" y="242" class="m" font-size="15" fill="{sub}">{small[1]}</text></g>''')
-w('stats', HEAD.format(w=1200, h=316, a=f"On GitHub: {tiles[0][0]} contributions in the last year, {tiles[1][0]} in my busiest month.", css='') + DOTS + card(1200, 316) + f'''
+<text x="{x+24}" y="220" class="m" font-size="15" fill="{sub}">{small[0]}</text><text x="{x+24}" y="242" class="m" font-size="15" fill="{sub}">{small[1]}</text>{sparks[i]}</g>''')
+w('stats', HEAD.format(w=1200, h=316, a=f"On GitHub: {tiles[0][0]} contributions in the last year, {tiles[1][0]} in my busiest month.", css='.gr{transform-box:fill-box;transform-origin:bottom;animation:gr .6s cubic-bezier(.2,.8,.2,1) both}@keyframes gr{from{transform:scaleY(0)}}') + DOTS + card(1200, 316) + f'''
 <text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="#f1f1ec">On GitHub</text>
 <text x="1152" y="70" class="m up" font-size="14" fill="#7f7f88" text-anchor="end">{stamp}</text>
 {''.join(ts)}
